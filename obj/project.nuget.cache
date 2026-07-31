@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "/r2nB0BpELE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\PC\\OneDrive\\Escritorio\\DietasMVC\\DietasMVC.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PC\\.nuget\\packages\\markdig\\1.3.2\\markdig.1.3.2.nupkg.sha512"
+  ],
+  "logs": []
+}

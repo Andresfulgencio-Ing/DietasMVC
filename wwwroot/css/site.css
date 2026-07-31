@@ -1,0 +1,167 @@
+﻿html {
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus,
+.form-control:focus, .form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #dc3545; /* rojo Bootstrap */
+}
+
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+body {
+    margin-bottom: 60px;
+    background-image: url('/imags/Spartan.png'); /* imagen de fondo */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #fff; /* texto claro para contraste */
+}
+
+/* Tabla de dietas */
+#resultadoDieta table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+#resultadoDieta th, #resultadoDieta td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+#resultadoDieta th {
+    background-color: #dc3545; /* rojo principal */
+    color: white;
+}
+
+#resultadoDieta tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+#resultadoDieta {
+    animation: fadeIn 0.6s ease-in-out;
+    width: 100%;
+    max-width: 900px;
+    margin: 30px auto;
+    clear: both;
+}
+
+/* Animación */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Contenedor horizontal para encabezado y formulario */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+/* Encabezado vertical ancho completo */
+.header-vertical {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 30px;
+    background-color: rgba(0,0,0,0.5); /* fondo oscuro semitransparente */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+    .header-vertical h2 {
+        color: #dc3545; /* rojo fitness */
+        font-weight: 700;
+        margin: 0 0 10px 0;
+        width: 100%;
+    }
+
+    .header-vertical h5 {
+        color: #f1f1f1;
+        margin: 0 0 10px 0;
+        width: 100%;
+    }
+
+    .header-vertical p {
+        color: #ddd;
+        font-size: 15px;
+        margin: 0;
+        width: 100%;
+    }
+.formulario-transparente {
+    background-color: rgba(0, 0, 0, 0.5); /* fondo oscuro semitransparente */
+    color: #f1f1f1;
+    border: none; /* elimina el borde blanco */
+    border-radius: 10px;
+    padding: 20px;
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto;
+    box-shadow: none; /* elimina la sombra blanca */
+}
+
+    .formulario-transparente label {
+        color: #fff; /* etiquetas en blanco para contraste */
+    }
+
+/* Botón rojo */
+.btn-danger {
+    background-color: #dc3545;
+    border: none;
+    font-weight: bold;
+}
+
+    .btn-danger:hover {
+        background-color: #b02a37;
+    }
+
+/* Estilo oscuro para la respuesta */
+.respuesta-dark {
+    background-color: #121212;
+    color: #f5f5f5;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(220, 53, 69, 0.5);
+    font-family: "Segoe UI", sans-serif;
+    line-height: 1.6;
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+    /* Títulos dentro de la respuesta */
+    .respuesta-dark h3, .respuesta-dark h4, .respuesta-dark h5 {
+        color: #ff4d4d;
+        margin-top: 15px;
+    }
+
+    /* Listas */
+    .respuesta-dark ul {
+        margin-left: 20px;
+    }
+
+    .respuesta-dark li {
+        margin-bottom: 5px;
+    }

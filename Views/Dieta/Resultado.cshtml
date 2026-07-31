@@ -1,0 +1,12 @@
+﻿@{
+    ViewBag.Title = "Dieta generada";
+}
+
+<h2 class="text-center">Dieta generada por IA</h2>
+<div class="card p-3 shadow-sm">
+    @Html.Raw(ViewBag.Respuesta)
+</div>
+
+<div class="mt-3 text-center">
+    <a asp-action="Generar" class="btn btn-secondary">Volver</a>
+</div>
